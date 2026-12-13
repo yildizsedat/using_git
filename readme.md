@@ -1,1 +1,3 @@
-## Adding some file from feaute branch
+## Welcome Git
+
+- This is coming from 'dev-sedat'
